@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "lastnecromancer",
+  "version": "${version}",
+  "name": "The Last Necromancer",
+  "description": "A dark fantasy necromancer RPG expansion for Minecraft.",
+  "authors": ["The Last Necromancer Project"],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.lastnecromancer.LastNecromancer"],
+    "client": ["dev.lastnecromancer.LastNecromancerClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
